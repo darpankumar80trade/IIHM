@@ -37,22 +37,25 @@ function App() {
   }, []);
 
   return (
-    <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<Layout />}>
-          <Route index element={<Home />} />
-          <Route path="about" element={<About />} />
-          <Route path="services" element={<Services />} />
-          <Route path="appointment" element={<Appointment />} />
-          <Route path="academy" element={<Academy />} />
-          <Route path="gallery" element={<Gallery />} />
-          <Route path="certificates" element={<Certificates />} />
-          <Route path="contact" element={<Contact />} />
-        </Route>
-        <Route path="/admin/login" element={<AdminLogin />} />
-        <Route path="/admin/dashboard" element={<AdminDashboard />} />
-      </Routes>
-    </BrowserRouter>
+    <>
+      <Toaster position="top-right" richColors />
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<Layout />}>
+            <Route index element={<Home />} />
+            <Route path="about" element={<About />} />
+            <Route path="services" element={<Services />} />
+            <Route path="appointment" element={<Appointment />} />
+            <Route path="academy" element={<Academy />} />
+            <Route path="gallery" element={<Gallery />} />
+            <Route path="certificates" element={<Certificates />} />
+            <Route path="contact" element={<Contact />} />
+          </Route>
+          <Route path="/admin/login" element={<AdminLogin />} />
+          <Route path="/admin/dashboard" element={<AdminDashboard />} />
+        </Routes>
+      </BrowserRouter>
+    </>
   );
 }
 
