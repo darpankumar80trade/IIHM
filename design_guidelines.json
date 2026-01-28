@@ -1,0 +1,97 @@
+{
+  "typography": {
+    "headings": {
+      "font_family": "Playfair Display, serif",
+      "weights": ["400", "600", "700"],
+      "usage": "All section titles, hero text, and major calls to action. Use italic variant for emphasis words."
+    },
+    "body": {
+      "font_family": "Manrope, sans-serif",
+      "weights": ["300", "400", "500"],
+      "usage": "Paragraphs, navigation, buttons, and UI elements."
+    },
+    "import_instruction": "Import fonts from Google Fonts in index.css: @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');"
+  },
+  "colors": {
+    "palette": {
+      "primary": "#0A0A0A",
+      "secondary": "#D4AF37",
+      "accent": "#FFFFFF",
+      "background": "#050505",
+      "surface": "#121212",
+      "text_primary": "#FFFFFF",
+      "text_secondary": "#A1A1AA",
+      "border": "#27272A"
+    },
+    "gradients": {
+      "gold_luxury": "linear-gradient(135deg, #D4AF37 0%, #F3E5AB 50%, #D4AF37 100%)",
+      "dark_overlay": "linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.8) 100%)"
+    },
+    "usage_rules": {
+      "buttons": "Use Gold Luxury gradient for primary CTAs with black text. Use white outline for secondary buttons.",
+      "backgrounds": "Main background is #050505. Cards are #121212 with a subtle 1px border of #27272A.",
+      "text": "Headings in White or Gold. Body text in #A1A1AA (Zinc-400)."
+    }
+  },
+  "layout": {
+    "grid_system": {
+      "marketing": "Use the 'Tetris' grid (Mode A) for services and gallery. Mix col-span-4, col-span-8, and col-span-full.",
+      "dashboard": "Use High Density Grid (Mode B). Tight gap-4, uniform heights."
+    },
+    "spacing": {
+      "section_padding": "py-24 or py-32 for major sections.",
+      "container_padding": "px-6 md:px-12 lg:px-24",
+      "element_gap": "gap-8 or gap-12 for breathing room."
+    },
+    "container": "max-w-7xl mx-auto"
+  },
+  "components": {
+    "marketing_strategy": "Build custom HTML/Tailwind layouts. Do NOT use Shadcn cards for the landing page. Use raw divs with borders and padding.",
+    "dashboard_strategy": "Use Shadcn components (Table, Form, Dialog, Sidebar) but customize colors to match the dark/gold theme.",
+    "specific_components": {
+      "navbar": "Floating glassmorphism header. bg-black/50 backdrop-blur-xl border-b border-white/10.",
+      "buttons": "Pill-shaped. Primary: Gold gradient bg, Black text. Secondary: Transparent bg, White border, White text.",
+      "cards": "Dark surface (#121212), 1px border (#27272A), hover:border-[#D4AF37] transition-colors duration-300.",
+      "forms": "Minimalist inputs. bg-transparent, border-b border-white/20 (no full border), focus:border-[#D4AF37]."
+    }
+  },
+  "assets": {
+    "hero_images": [
+      "https://images.unsplash.com/photo-1728488447889-13f95adcf5a0?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "https://images.unsplash.com/photo-1694485190402-3ed8f6e85350?crop=entropy&cs=srgb&fm=jpg&q=85"
+    ],
+    "service_images": {
+      "makeup": "https://images.unsplash.com/photo-1512053566926-1985a171b354?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "hair": "https://images.unsplash.com/photo-1654403868650-b67027f3627f?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "styling": "https://images.unsplash.com/photo-1762745103094-6760fab8eb50?crop=entropy&cs=srgb&fm=jpg&q=85"
+    },
+    "academy_images": [
+      "https://images.pexels.com/photos/6346833/pexels-photo-6346833.jpeg",
+      "https://images.pexels.com/photos/8199166/pexels-photo-8199166.jpeg"
+    ],
+    "gallery_placeholders": [
+      "https://images.unsplash.com/photo-1617113370852-2371f361f9fa?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "https://images.unsplash.com/photo-1589497283482-523bf50168b5?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "https://images.pexels.com/photos/29827582/pexels-photo-29827582.jpeg"
+    ]
+  },
+  "motion": {
+    "library": "framer-motion",
+    "scroll": "lenis (smooth scrolling)",
+    "guidelines": {
+      "entrance": "Staggered fade-up for grid items. duration: 0.6, ease: [0.22, 1, 0.36, 1]",
+      "hover": "Scale 1.02 for images. Text color shift to Gold for links.",
+      "parallax": "Use subtle parallax on hero background images."
+    }
+  },
+  "universal_guidelines": {
+    "theme": "Dark Mode Only (Luxury)",
+    "anti_patterns": [
+      "Do not use purple or teal.",
+      "Do not use default Shadcn card styles.",
+      "Do not use 'Inter' font for headings."
+    ],
+    "accessibility": "Ensure Gold text is only used on very dark backgrounds for contrast. Use White for main reading text."
+  },
+  "instructions_to_main_agent": "1. Install 'lenis' and 'framer-motion'. 2. Set up the font imports in index.css immediately. 3. Create a 'Layout' component that wraps the app with Lenis smooth scroll. 4. Build the 'Hero' section first to establish the visual tone."
+}
